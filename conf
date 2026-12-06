@@ -39,6 +39,4 @@ to_build="
 ./index.html
 ./rss.xml
 ./contact.html
-./highlights.html
-./openclaw-helm.html
 "
