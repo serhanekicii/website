@@ -1,5 +1,5 @@
 # Stage 1: Build the website
-FROM debian:bullseye AS builder
+FROM debian:trixie AS builder
 
 # Install necessary dependencies
 RUN apt-get update && \
