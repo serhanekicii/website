@@ -1,8 +1,0 @@
-title="Highlights & Notes"
-description="A public collection of my highlights and notes, automatically synced from books I read on my e-reader and articles I save to Karakeep."
-site_description="$description"
-page_title="$title"
-page_path="highlights.html"
-page_type="article"
-og_type="article"
-site_keywords="highlights, notes, reading, kindle, books, quotes"
